@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free OpenClaw Quickstart Guide</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #fff;
+        }
+        .top-banner {
+            background: #dc2626;
+            color: #fff;
+            padding: 0.8rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+        }
+        .audience-bar {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 1.5rem 2rem;
+        }
+        .audience-bar-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .audience-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: #dc2626;
+            font-weight: bold;
+        }
+        .audience-items {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .audience-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .audience-item::before {
+            content: "✓";
+            color: #dc2626;
+            font-weight: bold;
+        }
+        .hero {
+            background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+            color: #fff;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .headline {
+            font-size: 3.5rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+        .headline span {
+            color: #dc2626;
+        }
+        .subhead {
+            font-size: 1.3rem;
+            color: #ccc;
+            margin-bottom: 2.5rem;
+        }
+        .optin-box {
+            background: #fff;
+            padding: 3rem;
+            border-radius: 8px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .optin-box h3 {
+            color: #1a1a1a;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .optin-box p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+        input[type="email"] {
+            width: 100%;
+            padding: 1rem;
+            font-size: 1rem;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+        }
+        .cta-button {
+            display: block;
+            width: 100%;
+            background: #dc2626;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: bold;
+            padding: 1rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .privacy {
+            color: #999;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+        }
+        .features {
+            padding: 4rem 2rem;
+            background: #f8f9fa;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .feature {
+            background: #fff;
+            padding: 2rem;
+            border-left: 4px solid #dc2626;
+        }
+        .feature h3 {
+            color: #dc2626;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-banner">
+    FREE OPENCLAW QUICKSTART GUIDE — DEPLOY AI AGENTS IN 37 MINUTES
+</div>
+
+<div class="audience-bar">
+    <div class="audience-bar-content">
+        <span class="audience-label">Perfect For:</span>
+        <div class="audience-items">
+            <span class="audience-item">AI Consultants</span>
+            <span class="audience-item">AI Agency Startups</span>
+            <span class="audience-item">Side Hustle AI Income Seekers</span>
+        </div>
+    </div>
+</div>
+
+<div class="hero">
+    <div class="container">
+        <h1 class="headline">Deploy AI Agents in <span>37 Minutes</span></h1>
+        <p class="subhead">The complete guide to building a $3,400/month AI agency with OpenClaw</p>
+        
+        <div class="optin-box">
+            <h3>Get The Free Guide</h3>
+            <p>Enter your email for instant access:</p>
+            <form action="thankyou.html" method="GET">
+                <input type="email" name="email" placeholder="Your best email address" required>
+                <button type="submit" class="cta-button">Send Me The Guide →</button>
+            </form>
+            <p class="privacy">🔒 No spam. Unsubscribe anytime.</p>
+        </div>
+    </div>
+</div>
+
+<div class="features">
+    <div class="container">
+        <h2 style="text-align: center; font-size: 2rem;">What You'll Learn</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>⚡ 37-Minute Deployment</h3>
+                <p>From idea to live agent. No coding required.</p>
+            </div>
+            <div class="feature">
+                <h3>🎯 20+ Pre-Built Skills</h3>
+                <p>Voice agents, chatbots, automation ready to go.</p>
+            </div>
+            <div class="feature">
+                <h3>💰 Recurring Revenue</h3>
+                <p>Charge $297-$997/month per client.</p>
+            </div>
+            <div class="feature">
+                <h3>🔒 Private & Secure</h3>
+                <p>Runs on your computer. Your data stays yours.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

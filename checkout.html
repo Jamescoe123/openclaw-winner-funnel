@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Order — OpenClaw Agency Accelerator</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #f8f9fa;
+        }
+        .top-banner {
+            background: #dc2626;
+            color: #fff;
+            padding: 0.8rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+        }
+        .audience-bar {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 1.5rem 2rem;
+        }
+        .audience-bar-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .audience-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: #dc2626;
+            font-weight: bold;
+        }
+        .audience-items {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .audience-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .audience-item::before {
+            content: "✓";
+            color: #dc2626;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .order-box {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        .order-box h1 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+        .product-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        .total-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem 0;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-top: 2px solid #1a1a1a;
+            margin-top: 1rem;
+        }
+        .payment-button {
+            display: block;
+            width: 100%;
+            padding: 1.2rem;
+            margin: 1rem 0;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+        }
+        .stripe-button {
+            background: #635BFF;
+            color: #fff;
+        }
+        .paypal-button {
+            background: #0070BA;
+            color: #fff;
+        }
+        .guarantee-box {
+            background: #f0f8f0;
+            border: 1px solid #22c55e;
+            padding: 1.5rem;
+            text-align: center;
+            border-radius: 4px;
+            margin-top: 2rem;
+        }
+        .secure {
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-banner">
+    FREE OPENCLAW QUICKSTART GUIDE — DEPLOY AI AGENTS IN 37 MINUTES
+</div>
+
+<div class="audience-bar">
+    <div class="audience-bar-content">
+        <span class="audience-label">Perfect For:</span>
+        <div class="audience-items">
+            <span class="audience-item">AI Consultants</span>
+            <span class="audience-item">AI Agency Startups</span>
+            <span class="audience-item">Side Hustle AI Income Seekers</span>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="order-box">
+        <h1>Complete Your Order</h1>
+        
+        <p class="product-name">OpenClaw Agency Accelerator</p>
+        <p style="color: #666; margin-bottom: 1.5rem;">Deploy AI agents in 37 minutes. Build a $3,400/month agency.</p>
+        
+        <div class="price-row">
+            <span>Regular Price</span>
+            <span style="text-decoration: line-through; color: #999;">$997</span>
+        </div>
+        <div class="price-row">
+            <span>Founder Discount</span>
+            <span style="color: #22c55e;">-$500</span>
+        </div>
+        <div class="total-row">
+            <span>Total</span>
+            <span>$497</span>
+        </div>
+
+        <div style="margin: 2rem 0;">
+            <p style="font-weight: bold; margin-bottom: 1rem;">What You're Getting:</p>
+            <ul style="list-style: none; color: #444;">
+                <li style="margin-bottom: 0.5rem;">✓ 20+ pre-built agent skills</li>
+                <li style="margin-bottom: 0.5rem;">✓ 37-minute deployment framework</li>
+                <li style="margin-bottom: 0.5rem;">✓ Client acquisition system</li>
+                <li style="margin-bottom: 0.5rem;">✓ Pricing & packaging playbook</li>
+                <li style="margin-bottom: 0.5rem;">✓ Private community access</li>
+                <li>✓ Weekly implementation calls</li>
+            </ul>
+        </div>
+
+        <p style="font-weight: bold; margin-bottom: 1rem;">Choose Payment Method:</p>
+        
+        <button class="payment-button stripe-button" onclick="alert('Stripe integration coming soon')">
+            💳 Pay with Card — $497
+        </button>
+        
+        <button class="payment-button paypal-button" onclick="alert('PayPal integration coming soon')">
+            🅿️ Pay with PayPal — $497
+        </button>
+
+        <div class="guarantee-box">
+            <p style="font-weight: bold; margin-bottom: 0.5rem;">🛡️ 7-Day Money-Back Guarantee</p>
+            <p style="color: #444; font-size: 0.95rem;">Deploy an agent. Test the system. If it's not the fastest deployment framework you've ever used, email me for a full refund. No questions asked.</p>
+        </div>
+    </div>
+
+    <div class="secure">
+        <p>🔒 Secure Checkout • 256-bit SSL Encryption</p>
+        <p style="margin-top: 0.5rem;">Questions? Email: a007@agentmail.to</p>
+    </div>
+</div>
+
+</body>
+</html>
